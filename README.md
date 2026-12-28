@@ -2,9 +2,19 @@
 
 A mod for the ZX Spectrum Next of the Spectrum game Hero Quest: Return of the Witch Lord, by Gremlin Graphics, with 256-colour pictures, hardware sprites that walk smoothly, and the music and the effects together. All ten quests are here, with the rules, the dice and the texts of the original. The start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
-<img src="docs/screenshots/room.png" width="256" height="192" alt="The four heroes among skeletons, a mummy and a zombie"> <img src="docs/screenshots/fight.png" width="256" height="192" alt="A blow kills a zombie"> <img src="docs/screenshots/quest.png" width="256" height="192" alt="Warriors of chaos in an armoury">
+<img src="docs/screenshots/room.png" width="256" height="192" alt="The four heroes among a skeleton, a mummy and a zombie"> <img src="docs/screenshots/quest.png" width="256" height="192" alt="Heroes and warriors of chaos in an armoury"> <img src="docs/screenshots/fight.png" width="256" height="192" alt="A blow kills a zombie">
 
 A barbarian, a dwarf, an elf and a wizard go into a dungeon, turn by turn. One to four players share the keys. When all heroes have had their turn, Morcar moves his monsters.
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Hero Quest: Return of the Witch Lord Enhancer](https://spun.nextbestnetwork.com/catalogue/fz1hzb). On a Next with SPUN:
+
+```
+.spun get fz1hzb
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/fz1hzb/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/hero_quest_return_of_the_witch_lord](https://www.stalepixels.com/dev/spooge/hero_quest_return_of_the_witch_lord/).
 
 ## Start it
 
