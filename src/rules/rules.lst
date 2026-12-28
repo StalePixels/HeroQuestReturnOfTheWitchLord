@@ -1,0 +1,6 @@
+rooms.c
+turn.c
+fight.c
+things.c
+search.c
+quest.c
